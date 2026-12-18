@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phillip Kolale – Direction in Every Connection</title>
+<meta name="claude:search" content="Multi-page personal and business website for Phillip Kolale of Vector Node in Eldoret, Kenya: home, about, experience, services with prices in Kenyan shillings, and a contact form that opens WhatsApp. Dark glassmorphism with an animated network background in mint green and electric violet.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#060914;--text:#e9eefc;--muted:#9aa6c7;--mint:#3dffb5;--violet:#7c5cff;--glass:rgba(255,255,255,.06);--line:rgba(160,150,255,.22);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(circle at 15% 10%,#1a1450 0,transparent 42%),radial-gradient(circle at 90% 70%,#06352f 0,transparent 40%),var(--bg);color:var(--text);font-family:"Book Antiqua","Palatino Linotype",Palatino,"Times New Roman",serif;line-height:1.65;overflow-x:hidden;min-height:100vh}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+a{color:inherit;text-decoration:none}
+svg{width:1.4em;height:1.4em;fill:none;stroke:var(--mint);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 20px 50px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.22)}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;margin:12px auto;width:min(1100px,94%);display:flex;align-items:center;justify-content:space-between;padding:10px 20px}
+.brand{font-weight:700;font-size:1.25rem;letter-spacing:.03em}
+.brand b{background:linear-gradient(90deg,var(--mint),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav ul a{display:block;padding:6px 14px;border-radius:999px;color:var(--muted);transition:.25s}
+nav ul a:hover,nav ul a.on{color:#041310;background:linear-gradient(135deg,var(--mint),#7df0d8)}
+main{position:relative;z-index:1;width:min(1100px,92%);margin:0 auto}
+.page{display:none;padding:120px 0 60px;opacity:0;transform:translateY(24px) scale(.98);filter:blur(8px);transition:opacity .45s ease,transform .45s ease,filter .45s ease}
+.page.show{display:block}
+.page.in{opacity:1;transform:none;filter:none}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,4rem)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);text-align:center}
+.g{background:linear-gradient(90deg,var(--mint),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cy{color:var(--mint)}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 38px}
+#p-home.show{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.motto{font-style:italic;color:#c9d2f5;font-size:1.25rem;margin:0 0 14px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.btn{padding:12px 26px;border-radius:999px;border:1px solid var(--line);cursor:pointer;font:inherit;font-weight:700;color:var(--text);background:var(--glass);transition:.25s;display:inline-block}
+.btn.p{background:linear-gradient(135deg,var(--mint),var(--violet));color:#050816;border:0;box-shadow:0 8px 28px rgba(124,92,255,.45)}
+.btn:hover{transform:translateY(-3px)}
+.scene{position:relative;display:grid;place-items:center;min-height:380px;perspective:1000px}
+.term{width:min(430px,100%);padding:0;overflow:hidden;transform:rotateY(-12deg) rotateX(6deg);animation:bob 6s ease-in-out infinite;border-color:rgba(61,255,181,.35)}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.05);font-size:.8rem;color:var(--muted)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}.bar span{margin-left:auto}
+.term pre{margin:0;padding:18px;min-height:250px;font:13px/1.7 "Courier New",monospace;color:#d6e4ff;white-space:pre-wrap;word-break:break-word}
+.term pre .k{color:#a692ff}.term pre .s{color:var(--mint)}
+.term pre::after{content:"▍";color:var(--mint);animation:blink 1s steps(1) infinite}
+.chip{position:absolute;padding:6px 14px;border-radius:999px;font-weight:700;font-size:.85rem;background:rgba(124,92,255,.25);border:1px solid var(--line);color:var(--mint);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:float 5s ease-in-out infinite}
+.c1{top:4%;left:0}.c2{top:10%;right:0;animation-delay:-1s}.c3{bottom:6%;left:0;animation-delay:-2s}.c4{bottom:2%;right:4%;animation-delay:-3s}
+
+
+
+
+@keyframes bob{50%{transform:rotateY(-6deg) rotateX(3deg) translateY(-10px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes float{50%{transform:translateY(-18px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;perspective:1000px}
+.card{padding:26px;transform-style:preserve-3d;transition:transform .15s ease-out}
+.card svg{width:2.2em;height:2.2em;margin-bottom:10px}
+.price{font-size:1.4rem;font-weight:700;color:var(--mint);margin:8px 0}
+.card ul{padding-left:18px;color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.skills span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(124,92,255,.14);font-size:.9rem}
+form{padding:30px;display:grid;gap:14px}
+input,select,textarea{width:100%;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);font:inherit}
+select option{color:#000}
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}
+.info{padding:30px}.info p{display:flex;gap:12px;align-items:center;word-break:break-word}
+footer{position:relative;z-index:1;text-align:center;color:var(--muted);padding:30px 0}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;box-shadow:0 10px 30px rgba(37,211,102,.5)}
+.wa svg{stroke:#fff;width:30px;height:30px}
+input,select,textarea{font-size:16px}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer;place-items:center}
+@media(max-width:1024px){#p-home.show{gap:18px}.contact{grid-template-columns:1fr}.scene{min-height:340px}}
+@media(max-width:820px){nav{flex-wrap:wrap;padding:8px 14px}.menu{display:grid}nav ul{display:none;width:100%;flex-direction:column;margin-top:8px}nav.open ul{display:flex}nav ul a{padding:12px 14px;font-size:1.05rem}#p-home.show,.about,.contact{grid-template-columns:1fr}#p-home.show{min-height:auto;gap:30px;padding-top:110px}.page{padding:100px 0 50px}.scene{min-height:320px}.term{transform:none;animation:none}.btns .btn{flex:1;text-align:center}footer{padding-bottom:90px}}
+@media(max-width:480px){h1{font-size:2rem}.motto{font-size:1.05rem}.term pre{font-size:11.5px;padding:12px;min-height:230px}.chip{font-size:.75rem;padding:4px 10px}.card,.info,form{padding:20px}.grid{grid-template-columns:1fr}.price{font-size:1.2rem}.sub{margin-bottom:26px}}
+@media(hover:none){.card{transform:none!important}}
+@media(prefers-reduced-motion:reduce){.term,.chip{animation:none}.page{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<nav class="glass"><a class="brand" href="#home"><b>Phillip Kolale</b></a>
+<button class="menu" id="mn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<main>
+<section class="page" id="p-home">
+<div><p class="motto">“Direction in Every Connection.”</p>
+<h1>Hi, I’m <span class="g">Phillip Kolale</span>. I build smart digital solutions.</h1>
+<p style="color:var(--muted);max-width:520px">Under Vector Node, I design websites and web applications, secure systems and analyse data for Kenyan businesses, giving you a clear direction and the connections to grow.</p>
+<div class="btns"><a class="btn p" href="#contact">Start a Project</a><a class="btn" href="#services">Services &amp; Prices</a></div></div>
+<div class="scene"><div class="term glass"><div class="bar"><i></i><i></i><i></i><span>phillip.js</span></div><pre id="code" aria-label="Code sample about Phillip Kolale"></pre></div><div class="chip c1">WordPress</div><div class="chip c2">Python</div><div class="chip c3">JavaScript</div><div class="chip c4">Linux</div></div>
+</section>
+
+<section class="page" id="p-about"><h2>About <span class="g">Me</span></h2>
+<p class="sub">A vector gives direction; a node is a point of connection. That is how Vector Node works: setting the right course and connecting you to the right technology.</p>
+<div class="about">
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg><h3>Who I Am</h3><p style="color:var(--muted)">I am Kolale Phillip Ochieng, a Computer Technician, web and graphics designer, cybersecurity specialist and data analyst based in Eldoret. With over a decade of ICT experience at the University of Eldoret and a BSc in Computer Security and Forensics, I combine hardware and software troubleshooting with web development and creative problem-solving. I am disciplined, energetic and sociable, and I work independently to strict deadlines.</p></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><h3>Mission &amp; Skills</h3><p style="color:var(--muted)">To make quality technology affordable and accessible to every Kenyan business.</p>
+<div class="skills"><span>HTML &amp; CSS</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>WordPress</span><span>MySQL</span><span>MongoDB</span><span>Linux</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>Cybersecurity</span><span>Cloud Computing</span><span>Graphics Design</span></div></div>
+</div></section>
+
+<section class="page" id="p-experience"><h2>Experience &amp; <span class="g">Credentials</span></h2>
+<p class="sub">Over a decade of hands-on ICT work, plus websites delivered for organisations across East Africa.</p>
+<div class="grid">
+<div class="glass card"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Computer Technician</h3><p class="cy" style="margin:0">University of Eldoret · July 2014 to date</p><ul><li>First point of ICT support for staff and students</li><li>Remote and physical troubleshooting</li><li>Support for the University Senate secretariat</li><li>Logging issues and recommending improvements</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><h3>Website Consultant</h3><p class="cy" style="margin:0">WordPress · Feb 2024 to date</p><ul><li>Custom themes, plugins and responsive design</li><li>Database management and performance tuning</li><li>Security updates and SEO best practices</li><li>Close collaboration with clients and content teams</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><h3>Websites I Run</h3><ul><li><a class="cy" href="https://www.biocosmoskenya.org/" target="_blank" rel="noopener">Biocosmos Kenya</a></li><li><a class="cy" href="https://www.biocosmosuganda.org/" target="_blank" rel="noopener">Biocosmos Uganda</a></li><li><a class="cy" href="https://www.biocosmosrwanda.org/" target="_blank" rel="noopener">Biocosmos Rwanda</a></li><li><a class="cy" href="https://databeam.co.ke/" target="_blank" rel="noopener">Databeam Network Limited</a></li><li><a class="cy" href="https://aradvocatesllp.com/" target="_blank" rel="noopener">AR Advocates LLP</a></li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><h3>Education</h3><ul><li>BSc Computer Security and Forensics, JOOUST (2019)</li><li>Diploma in Linux for Engineering &amp; IT Applications, JOOUST (2014)</li><li>KCSE, Kisumu Boys High School (2009)</li></ul></div>
+<div class="glass card" style="grid-column:1/-1"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg><h3>Certifications</h3><div class="skills"><span>Cyber Threat Management</span><span>Data Analytics Essentials</span><span>Introduction to Data Science</span><span>Ethical Hacker</span><span>Introduction to IoT</span><span>Packet Tracer</span><span>Cisco NDG Linux Essentials</span><span>Cyber Security Awareness</span><span>BigBlueButton &amp; Moodle LMS</span><span>CCNA (Small to Medium Business)</span></div></div>
+</div></section>
+
+<section class="page" id="p-services"><h2>My <span class="g">Services</span></h2>
+<p class="sub">Transparent pricing in Kenyan Shillings (KES). Final quotes depend on your needs, so contact me for a free consultation.</p>
+<div class="grid">
+<div class="glass card"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>Website Design</h3><div class="price">From KES 30,000</div><ul><li>WordPress or custom, up to 5 pages</li><li>Contact form &amp; WhatsApp link</li><li>1 month free support</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><h3>Web Applications</h3><div class="price">From KES 40,000</div><ul><li>Custom systems for business &amp; schools</li><li>Database &amp; user logins</li><li>Training included</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg><h3>E-commerce Store</h3><div class="price">From KES 45,000</div><ul><li>Product catalogue &amp; cart</li><li>M-Pesa payment ready</li><li>Admin dashboard</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg><h3>Logo &amp; Branding</h3><div class="price">From KES 5,000</div><ul><li>Logo with 3 concepts</li><li>Colours &amp; font guide</li><li>Business card design</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-3 3-2.4-.6-.6-2.4z"/></svg><h3>IT Support &amp; Repair</h3><div class="price">From KES 1,500 / visit</div><ul><li>Computer repair &amp; software</li><li>Virus removal &amp; data backup</li><li>Monthly plans from KES 5,000</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><h3>Data Analytics</h3><div class="price">From KES 8,000</div><ul><li>Data cleaning &amp; analysis</li><li>Dashboards &amp; reports</li><li>Python &amp; database queries</li></ul></div>
+<div class="glass card"><svg viewBox="0 0 24 24"><path d="M20 17.6A5 5 0 0018 8h-1.3A8 8 0 104 16.3"/><path d="M8 19h8"/></svg><h3>Website Care &amp; SEO</h3><div class="price">KES 6,000 / month</div><ul><li>Updates, backups &amp; security</li><li>Speed optimisation</li><li>SEO and bug fixes</li></ul></div>
+</div></section>
+
+<section class="page" id="p-contact"><h2>Get in <span class="g">Touch</span></h2>
+<p class="sub">Tell me about your project and I will reply on WhatsApp.</p>
+<div class="contact">
+<div class="glass info"><h3>Contact Details</h3>
+<p><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg><a href="tel:+254110943805">0110 943 805</a></p>
+<p><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><a href="mailto:philipkolale@gmail.com">philipkolale@gmail.com</a></p>
+<p><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/phillip-kolale-b0476533/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><a href="https://github.com/phillipkolale/" target="_blank" rel="noopener">GitHub</a></p>
+<p><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Eldoret, Kenya</p>
+<p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon–Sat, 8:00 AM – 6:00 PM</p>
+<a class="btn p" style="margin-top:10px" href="https://wa.me/254110943805?text=Hello%20Phillip%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form class="glass" id="f">
+<input id="n" placeholder="Your name" required>
+<input id="p" type="tel" placeholder="Your phone number" required>
+<select id="s"><option>Website Design</option><option>Web Applications</option><option>E-commerce Store</option><option>Logo &amp; Branding</option><option>IT Support &amp; Repair</option><option>Data Analytics</option><option>Website Care &amp; SEO</option><option>Other</option></select>
+<textarea id="m" rows="4" placeholder="Describe your project" required></textarea>
+<button class="btn p" type="submit">Send via WhatsApp</button>
+<small id="ok" style="color:var(--mint)"></small></form>
+</div></section>
+</main>
+
+<footer>© 2026 Phillip Kolale · Vector Node · Direction in Every Connection</footer>
+<a class="wa" href="https://wa.me/254110943805" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1121 11.5z"/></svg></a>
+
+<script>
+// Page router with fade-out / fade-in transitions
+var pages=['home','about','experience','services','contact'],cur=null,busy=false;
+function show(name,first){
+  if(pages.indexOf(name)<0)name='home';
+  var next=document.getElementById('p-'+name);
+  document.querySelectorAll('nav ul a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+name)});
+  if(cur===next)return;
+  function enter(){cur=next;next.classList.add('show');window.scrollTo(0,0);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){next.classList.add('in')})});}
+  if(!cur||first){enter();return;}
+  var old=cur;old.classList.remove('in');
+  setTimeout(function(){old.classList.remove('show');enter();},450);
+}
+window.addEventListener('hashchange',function(){show(location.hash.slice(1))});
+show(location.hash.slice(1),true);
+
+// Contact form -> WhatsApp
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var t='Hello Phillip, my name is '+n.value+' (phone: '+p.value+'). Service: '+s.value+'. '+m.value;
+window.open('https://wa.me/254110943805?text='+encodeURIComponent(t),'_blank');
+ok.textContent='Opening WhatsApp… thank you!';this.reset();});
+
+// 3D tilt on cards
+document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateZ(10px)'});
+c.addEventListener('mouseleave',function(){c.style.transform=''});});
+
+// Mobile menu
+var nv=document.querySelector('nav'),mn=document.getElementById('mn');
+mn.addEventListener('click',function(){var o=nv.classList.toggle('open');mn.setAttribute('aria-expanded',o)});
+addEventListener('hashchange',function(){nv.classList.remove('open');mn.setAttribute('aria-expanded',false)});
+
+// Typing code terminal
+(function(){
+var seg=[['const ','k'],['phillip',''],[' = {\n',''],['  role: ',''],['"Web Developer & Security Analyst"','s'],[',\n',''],['  stack: ',''],['["WordPress","Python","JS","Linux"]','s'],[',\n',''],['  company: ',''],['"Vector Node"','s'],[',\n',''],['  base: ',''],['"Eldoret, Kenya"','s'],[',\n',''],['  available: ',''],['true','k'],['\n};\n\n',''],['phillip.',''],['buildYourIdea','k'],['();','']];
+var code=document.getElementById('code'),total=0,c=0;
+seg.forEach(function(s){total+=s[0].length});
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function render(){var left=c,h='';for(var i=0;i<seg.length&&left>0;i++){var t=seg[i][0].slice(0,left);left-=t.length;h+=seg[i][1]?'<span class="'+seg[i][1]+'">'+esc(t)+'</span>':esc(t)}code.innerHTML=h}
+function tick(){render();if(c<total){c++;setTimeout(tick,45)}else{setTimeout(function(){c=0;tick()},3500)}}
+tick();
+})();
+
+// Background: connected network nodes + falling code glyphs
+(function(){
+var cv=document.getElementById('bg'),x=cv.getContext('2d'),W,H,pts=[],gl=[],mx=-999,my=-999,G=['0','1','{ }','</>','01','//','&&','=>','#'];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;
+ var n=Math.min(90,Math.floor(W*H/16000));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5});
+ gl=[];for(i=0;i<28;i++)gl.push({x:Math.random()*W,y:Math.random()*H,v:.3+Math.random()*.8,t:G[Math.floor(Math.random()*G.length)],a:.08+Math.random()*.18});}
+addEventListener('resize',size);addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY});
+function draw(){x.clearRect(0,0,W,H);
+ x.font='16px monospace';
+ gl.forEach(function(g){g.y+=g.v;if(g.y>H+20){g.y=-20;g.x=Math.random()*W}x.fillStyle='rgba(61,255,181,'+g.a+')';x.fillText(g.t,g.x,g.y)});
+ for(var i=0;i<pts.length;i++){var p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+  var dm=Math.hypot(p.x-mx,p.y-my);if(dm<160){p.x+=(mx-p.x)*.012;p.y+=(my-p.y)*.012}
+  x.beginPath();x.arc(p.x,p.y,2,0,6.3);x.fillStyle='rgba(61,255,181,.8)';x.fill();
+  for(var j=i+1;j<pts.length;j++){var q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+   if(d<140){x.strokeStyle='rgba(124,92,255,'+(1-d/140)*.5+')';x.lineWidth=1;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}}
+ requestAnimationFrame(draw)}
+size();draw();
+})();
+</script>
+</body>
+</html>
